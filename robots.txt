@@ -4,3 +4,4 @@ Allow: /
 Disallow: /Audiofy/s/
 
 Sitemap: https://dipesh-as-ai.github.io/Audiofy/sitemap.xml
+Sitemap: https://dipesh-as-ai.github.io/sitemap.xml
