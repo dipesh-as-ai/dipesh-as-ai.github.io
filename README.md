@@ -1,0 +1,1 @@
+Hosts `.well-known/assetlinks.json` so Audiofy share links (`/Audiofy/s/...`) open directly in the Audiofy Android app, and redirects the root to the [Audiofy website](https://dipesh-as-ai.github.io/Audiofy/).

@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.audiofy.app",
+      "sha256_cert_fingerprints": [
+        "32:92:A0:D5:B3:23:57:1C:2F:83:89:42:C8:3A:F1:37:EF:BB:17:22:D4:F3:1F:D9:F3:A0:71:6E:01:89:75:29"
+      ]
+    }
+  }
+]
